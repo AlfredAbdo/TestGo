@@ -1,4 +1,4 @@
-EXE=heygo
+EXE=testgo
 WINDOWS=$(EXE)_win_amd64.exe
 LINUX=$(EXE)_linux_amd64
 MAC_INTEL=$(EXE)_darwin_amd64
