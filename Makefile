@@ -14,16 +14,16 @@ mac_intel: $(MAC_INTEL)
 mac_arm: $(MAC_ARM)
 
 $(WINDOWS):
-	env GOOS=windows GOARCH=amd64 go build -v -o $(WINDOWS) -ldflags="-s -w" ./testgo.go
+	env GOOS=windows GOARCH=amd64 go build -v -o $(WINDOWS) -ldflags="-s -w" ./main.go
 
 $(LINUX):
-	env GOOS=linux GOARCH=amd64 go build -v -o $(LINUX) -ldflags="-s -w" ./testgo.go
+	env GOOS=linux GOARCH=amd64 go build -v -o $(LINUX) -ldflags="-s -w" ./main.go
 
 $(MAC_INTEL):
-	env GOOS=darwin GOARCH=amd64 go build -v -o $(MAC_INTEL) -ldflags="-s -w" ./testgo.go
+	env GOOS=darwin GOARCH=amd64 go build -v -o $(MAC_INTEL) -ldflags="-s -w" ./main.go
 
 $(MAC_ARM):
-	env GOOS=darwin GOARCH=arm64 go build -v -o $(MAC_ARM) -ldflags="-s -w" ./testgo.go
+	env GOOS=darwin GOARCH=arm64 go build -v -o $(MAC_ARM) -ldflags="-s -w" ./main.go
 
 clean:
 	rm -f $(WINDOWS) $(LINUX) $(MAC_INTEL) $(MAC_ARM)
